@@ -1,0 +1,1 @@
+import {Link} from "react-router-dom";export default function Navbar(){return <header className="topbar"><Link to="/" className="brand"><span className="brand-mark">P</span><span>Pulsework<span className="brand-ai"> AI</span></span></Link><nav><Link to="/register">Register</Link><Link className="nav-login" to="/login">Login</Link></nav></header>}

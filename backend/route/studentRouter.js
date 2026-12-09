@@ -1,0 +1,14 @@
+import express from "express";
+import { getStudents, addStudent, getStudent, updateStudent, deleteStudent, registerStudent, loginStudent, getProfile, logoutStudent } from "../controller/studentController.js";
+import authMiddleware from "../middleware/authMiddleware.js";
+const router = express.Router();
+router.post("/register", registerStudent);
+router.post("/login", loginStudent);
+router.post("/logout", logoutStudent);
+router.get("/profile", authMiddleware, getProfile);
+router.get("/", getStudents);
+router.post("/", addStudent);
+router.get("/:id", getStudent);
+router.put("/:id", updateStudent);
+router.delete("/:id", deleteStudent);
+export default router;

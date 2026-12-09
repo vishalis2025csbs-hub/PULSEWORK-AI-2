@@ -1,0 +1,16 @@
+import axios from "axios";
+const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api", withCredentials: true, headers: { "Content-Type": "application/json" } });
+export const getStudents = async () => (await api.get("/students")).data;
+export const addStudent = async (student) => (await api.post("/students", student)).data;
+export const updateStudent = async (id, student) => (await api.put(`/students/${id}`, student)).data;
+export const deleteStudent = async (id) => (await api.delete(`/students/${id}`)).data;
+export const registerStudent = async (student) => (await api.post("/students/register", student)).data;
+export const loginStudent = async (student) => (await api.post("/students/login", student)).data;
+export const getProfile = async () => (await api.get("/students/profile")).data;
+export const logoutStudent = async () => (await api.post("/students/logout")).data;
+export const getTasks = async () => (await api.get("/tasks")).data;
+export const addTask = async (task) => (await api.post("/tasks", task)).data;
+export const updateTask = async (id, task) => (await api.put(`/tasks/${id}`, task)).data;
+export const deleteTask = async (id) => (await api.delete(`/tasks/${id}`)).data;
+export const getUsers = async () => (await api.get("/users")).data;
+export default api;

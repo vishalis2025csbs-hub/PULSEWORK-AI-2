@@ -1,0 +1,1 @@
+export default function About(){return <section className="page"><p className="eyebrow">ABOUT PULSEWORK</p><h1>Learn better, together.</h1><div className="panel"><h2>Peer Mentorship Network</h2><p>Pulsework helps students connect with peers, organise learning activities and support one another through shared knowledge.</p></div></section>}

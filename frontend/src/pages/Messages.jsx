@@ -1,0 +1,1 @@
+export default function Messages(){return <section className="page"><p className="eyebrow">COMMUNICATION</p><h1>Messages</h1><div className="panel"><h2>Messages workspace</h2><p>This page is ready for a messaging service integration. No messages are stored yet.</p></div></section>}
